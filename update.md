@@ -1,3 +1,6 @@
+https://github.com/xuan103/Ubuntu/wiki/_newWelcome to the wiki!
+
+* * * 
 ## 目錄
 
 *   [系統更新指令](#update)
