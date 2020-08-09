@@ -1,4 +1,4 @@
-https://github.com/xuan103/Ubuntu/wiki/_newWelcome to the wiki!
+Welcome to the wiki!
 
 * * * 
 ## 目錄
