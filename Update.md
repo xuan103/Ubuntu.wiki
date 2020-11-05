@@ -19,7 +19,7 @@ Welcome to the wiki!
 
 <h2 id="one">1. 取得套件檔案清單</h2> 
 
-輸入： `sudo apt-get update` <br />
+輸入： `sudo apt-get -y update` <br />
 
 * 用來取得遠端更新伺服器的套件檔案清單。
 
