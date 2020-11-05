@@ -13,6 +13,8 @@ Welcome to the wiki!
 
     *   [4. 新增套件](#four)
 
+    *   [5.  清除畫面](#five)
+
 * * *
 
 <h1 id="update">系統更新指令</h1> 
